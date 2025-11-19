@@ -1,8 +1,11 @@
-@import "~normalize.css" ;
+@import "~normalize.css";
 @import "fonts.css";
+@border: 2px solid gray;
+@gap: 20px;
+
 body {
-font-family: 'Open Sans', sans-serif;
-font-weight: 300;
+    font-family: 'Open Sans', sans-serif;
+    font-weight: 300;
 }
 
 h1 {
@@ -25,3 +28,13 @@ h1 {
     height: 300px;
     margin: 0 auto;
 }
+
+.code {
+    color: #f9f7f7;
+    background-color: #333;
+    padding: 20px;
+    border-radius: 5px;
+}
+
+
+
